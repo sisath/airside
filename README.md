@@ -1,14 +1,18 @@
-# CloseBy 1.4
+# CloseBy 1.4.1
 
 Offline Bluetooth group chats for up to eight nearby people. Any supported iPhone or Android can create or join. Android hosting requires BLE advertising support. One room connects at a time; the owner relays messages and must stay nearby with CloseBy open.
 
-## New in 1.4
+## New in 1.4.1
+
+The heart toolbar button opens the composer without sending. Press Send with an empty/whitespace-only message to send a heart, or enter custom text and Send. Dismissing the composer sends nothing.
+
+## Features From 1.4
 
 - Tap the CloseBy logo in a chat to return to today's chats, keeping the room and its saved history.
 - Removed explanatory banners/footer copy. App labels and controls use title case; user-authored text and names are preserved.
 - The chat menu contains Show Chat Code, Enable Message Alerts, Clear Messages On This Phone and End Chat, plus the actual app version. Alerts default on for each room, request OS permission and can be turned off. Clear affects only this phone's copy of the current room.
 - Tap the group icon to see current connected/available participants.
-- Photo, video and voice controls are icon buttons. Tap the heart to send a vibrating heart to the group and open an optional custom-message composer. Sending that message also carries the heart/vibration flag. Tap a heart message to reply. Incoming vibration respects the room's alerts setting and phone vibration settings; offline/suspended delivery still cannot be guaranteed.
+- Photo, video and voice controls are icon buttons. Tap the heart to open its composer. Send an empty heart or custom text explicitly; sending carries the heart/vibration flag. Tap a heart message to reply. Incoming vibration respects the room's alerts setting and phone vibration settings; offline/suspended delivery still cannot be guaranteed.
 - Encrypted room messages, approval, media and original expiry are retained. All participants should update to 1.4 for heart vibration support.
 
 ## Features From 1.3
